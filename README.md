@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://macboost-labs-2027.netlify.app/claude-pro-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-=for-the-badge&logo=apple&logoColor=white" alt="Install Claude Pro 2027">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-60A5FA?style=for-the-badge&logo=apple&logoColor=white" alt="Install Claude Pro 2027">
   </a>
 </p>
 
